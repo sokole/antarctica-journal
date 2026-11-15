@@ -1,0 +1,12 @@
+---
+import site from '../data/site.json';
+import { url } from '../lib/util';
+const stop = site.stops.find((s) => s.id === site.currentStop) ?? site.stops[0];
+const updated = new Date(site.statusUpdated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+<section class="card status" aria-label="Where is Eric now?">
+  <div class="label">Where is Eric now?</div>
+  <div class="where">{stop.name}</div>
+  <p style="margin:.3rem 0">{site.statusNote}</p>
+  <div class="meta">Updated {updated} &middot; <a href={url('/map/')}>See the whole trip</a></div>
+</section>

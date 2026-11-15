@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+import { url } from '../lib/util';
+---
+<Base title="For Teachers" description="How teachers and families can use this Antarctic field journal in the classroom.">
+  <h1>For Teachers &amp; Families</h1>
+  <p>
+    Thank you for following along! This site is a field journal written for elementary students. Here's how to
+    get the most out of it.
+  </p>
+
+  <h2>How to follow along</h2>
+  <ul>
+    <li><strong>Journal posts</strong> with photos and short videos go up whenever I have internet. Check the <a href={url('/journal/')}>Journal</a> page every few days.</li>
+    <li><strong>The <a href={url('/map/')}>Map</a> page</strong> shows where I am on the trip.</li>
+    <li><strong>More photos</strong> are in my <a href={site.albumUrl} target="_blank" rel="noopener">shared photo album</a>.</li>
+    <li><strong>Questions:</strong> send your class's questions through the <a href={url('/ask/')}>Ask a Scientist</a> form. Feel free to batch them!</li>
+  </ul>
+
+  <h2>Schedule (please read!)</h2>
+  <p>
+    Internet in Antarctica is limited. I expect to post fairly often from <strong>Scott Base</strong> (about Dec 10-17
+    and Jan 4-8). At the <strong>tent camps</strong> (about Dec 18 - Jan 4) internet may be absent or very slow,
+    so there may be <strong>gaps of a week or more</strong>. That's normal, and it's a great talking point about
+    life in remote places! Questions sent during a gap will be answered when I'm back online.
+  </p>
+  <p>
+    To keep people safe, I post about travel and camp moves <em>after</em> they happen, not ahead of time.
+  </p>
+
+  <h2>Classroom activity ideas</h2>
+  <ol>
+    <li><strong>Build a spectroscope:</strong> Use a cereal box, a slit of foil, and an old CD or DVD to split light into a rainbow. Compare sunlight, a lamp, and a phone screen. (Search "cereal box spectroscope" for step-by-step guides.)</li>
+    <li><strong>Why are leaves green?</strong> Shine a flashlight through a glass of water with a few drops of food coloring, or look at leaves through colored cellophane. What colors get through?</li>
+    <li><strong>How cold is it?</strong> Graph your town's daily high next to the temperature I report from Antarctica. Convert between &deg;F and &deg;C.</li>
+    <li><strong>The sun that never sets:</strong> In December the sun stays up all day and night in Antarctica. Chart your sunrise and sunset times and compare.</li>
+    <li><strong>Map math:</strong> Denver to Christchurch is about 7,700 miles; Christchurch to Antarctica is about 2,400 miles. How far is that compared to a trip you've taken?</li>
+    <li><strong>Pack it out:</strong> In Antarctica we must carry out <em>all</em> our trash. What would your class need to pack for a 10-day camp, and what trash would you carry home?</li>
+    <li><strong>Desert detectives:</strong> Is Antarctica a desert? Compare it with a hot desert (rain, snow, plants, animals).</li>
+  </ol>
+
+  <h2 id="privacy">Privacy &amp; safety</h2>
+  <ul>
+    <li>This site has <strong>no comments, no ads, no accounts, and no tracking cookies</strong>.</li>
+    <li>I will <strong>never post student names, photos, or work</strong> that could identify a child. When I answer questions I'll say something like "a 2nd grader asked..."</li>
+    <li>Questions are sent through a Google Form that teachers or parents fill in. Please use first names or no names.</li>
+    <li>Videos are hosted on this site (not YouTube) so they work on most school networks.</li>
+    <li>The photo album is hosted by Google Photos and is view-only.</li>
+  </ul>
+  <p class="meta">
+    This is a personal outreach site by {site.author}. It is not an official site of my employer, the National Science
+    Foundation, the U.S. Antarctic Program, or Antarctica New Zealand.
+  </p>
+</Base>

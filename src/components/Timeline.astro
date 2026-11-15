@@ -1,0 +1,14 @@
+---
+import site from '../data/site.json';
+const currentIndex = Math.max(0, site.stops.findIndex((s) => s.id === site.currentStop));
+---
+<ol class="timeline">
+  {site.stops.map((s, i) => (
+    <li class={i < currentIndex ? 'done' : i === currentIndex ? 'now' : ''}>
+      <span class="dot" aria-hidden="true"></span>
+      <div class="name">{s.name}</div>
+      <div class="dates">{s.dates}</div>
+      <p>{s.blurb}</p>
+    </li>
+  ))}
+</ol>

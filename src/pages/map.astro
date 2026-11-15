@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Timeline from '../components/Timeline.astro';
+---
+<Base title="Map & Trip" description="Where Eric is traveling: Denver to Christchurch, New Zealand, to Antarctica.">
+  <h1>Where in the world?</h1>
+  <p>Here's my journey from Colorado to the McMurdo Dry Valleys and back. The drawing is <em>not</em> to scale; the real distances are written on each leg.</p>
+
+  <div class="card" style="padding:.5rem">
+    <svg viewBox="0 0 900 520" role="img" aria-labelledby="map-title map-desc" style="width:100%;height:auto">
+      <title id="map-title">Trip map</title>
+      <desc id="map-desc">Route from Denver, Colorado, about 7,700 miles to Christchurch, New Zealand, then about 2,400 miles south to Scott Base in Antarctica, then about 55 miles west to the Dry Valleys.</desc>
+      <rect width="900" height="520" fill="#d9eef9" rx="12" />
+      <!-- equator -->
+      <line x1="0" y1="190" x2="900" y2="190" stroke="#9cc3dc" stroke-dasharray="8 8" />
+      <text x="890" y="182" text-anchor="end" font-size="16" fill="#4a6a80">Equator</text>
+      <!-- simplified land blobs -->
+      <path d="M620 40 C700 30 800 60 820 110 C840 160 790 170 760 150 C730 135 700 150 680 120 C660 95 610 80 620 40Z" fill="#c8b38d" />
+      <text x="720" y="100" font-size="17" fill="#5b4a2e" text-anchor="middle">North America</text>
+      <path d="M210 280 C240 270 250 300 240 320 C230 340 205 335 200 315 C196 300 200 288 210 280Z" fill="#c8b38d" />
+      <path d="M90 230 C150 215 190 240 180 270 C170 300 120 300 95 285 C70 270 70 240 90 230Z" fill="#c8b38d" />
+      <text x="130" y="215" font-size="17" fill="#5b4a2e" text-anchor="middle">Australia</text>
+      <text x="195" y="345" font-size="16" fill="#5b4a2e" text-anchor="end">New Zealand</text>
+      <path d="M40 470 C150 430 300 425 430 445 C560 465 700 440 860 470 L860 520 L40 520Z" fill="#ffffff" stroke="#b8d8ea" stroke-width="3" />
+      <text x="450" y="500" font-size="20" fill="#0b3954" text-anchor="middle" font-weight="700">ANTARCTICA</text>
+      <!-- route -->
+      <path d="M735 120 C600 160 350 220 225 300" fill="none" stroke="#d1495b" stroke-width="5" stroke-dasharray="12 9" />
+      <path d="M225 300 C230 360 250 410 262 448" fill="none" stroke="#d1495b" stroke-width="5" stroke-dasharray="12 9" />
+      <path d="M262 448 L238 456" fill="none" stroke="#d1495b" stroke-width="5" />
+      <!-- points -->
+      <circle cx="735" cy="120" r="9" fill="#0b3954" /><text x="745" y="140" font-size="17" font-weight="700" fill="#0b3954">Denver</text>
+      <circle cx="225" cy="300" r="9" fill="#0b3954" /><text x="242" y="328" font-size="17" font-weight="700" fill="#0b3954">Christchurch</text>
+      <circle cx="262" cy="448" r="9" fill="#0b3954" /><text x="275" y="440" font-size="17" font-weight="700" fill="#0b3954">Scott Base</text>
+      <circle cx="238" cy="456" r="7" fill="#4f772d" /><text x="140" y="478" font-size="16" font-weight="700" fill="#4f772d">Dry Valleys</text>
+      <!-- distance labels -->
+      <rect x="430" y="168" width="200" height="30" rx="8" fill="#fff" /><text x="530" y="189" font-size="16" text-anchor="middle" fill="#1b1b1b">~7,700 miles (flying)</text>
+      <rect x="275" y="375" width="190" height="30" rx="8" fill="#fff" /><text x="370" y="396" font-size="16" text-anchor="middle" fill="#1b1b1b">~2,400 miles south</text>
+      <rect x="20" y="410" width="190" height="30" rx="8" fill="#fff" /><text x="115" y="431" font-size="16" text-anchor="middle" fill="#1b1b1b">~55 miles by helicopter</text>
+    </svg>
+  </div>
+  <p class="meta">
+    Want to see the real places? Look up <a href="https://www.google.com/maps/search/McMurdo+Dry+Valleys" target="_blank" rel="noopener">McMurdo Dry Valleys</a>{' '}
+    and <a href="https://www.google.com/maps/search/Scott+Base+Antarctica" target="_blank" rel="noopener">Scott Base</a> on a map.
+  </p>
+
+  <h2>Trip timeline</h2>
+  <p>Dates are approximate. In Antarctica, <strong>the weather decides</strong> when airplanes and helicopters can fly!</p>
+  <Timeline />
+</Base>

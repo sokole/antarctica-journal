@@ -1,0 +1,22 @@
+{
+  "name": "antarctica-journal",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "family": "node scripts/build_family.mjs",
+    "prep-media": "python scripts/prep_media.py"
+  },
+  "dependencies": {
+    "astro": "^7.4.12"
+  },
+  "devDependencies": {
+    "marked": "^18.2.0",
+    "sharp": "^0.35.5",
+    "staticrypt": "^3.5.4"
+  }
+}

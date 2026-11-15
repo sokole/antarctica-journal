@@ -1,0 +1,77 @@
+---
+import '../styles/global.css';
+import site from '../data/site.json';
+import { url } from '../lib/util';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = site.description } = Astro.props;
+const pageTitle = title ? `${title} | ${site.title}` : site.title;
+const path = Astro.url.pathname.replace(/\/$/, '');
+
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/journal/', label: 'Journal' },
+  { href: '/science/', label: 'The Science' },
+  { href: '/map/', label: 'Map' },
+  { href: '/ask/', label: 'Ask a Scientist' },
+  { href: '/teachers/', label: 'For Teachers' },
+];
+const isCurrent = (href: string) => {
+  const full = url(href).replace(/\/$/, '');
+  return href === '/' ? path === full : path.startsWith(full);
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={url('/')}>
+          <span aria-hidden="true" style="font-size:2rem">&#x2744;&#xFE0F;</span>
+          <span>
+            <span class="brand-title">{site.title}</span><br />
+            <span class="brand-sub">{site.subtitle}</span>
+          </span>
+        </a>
+        <nav aria-label="Main">
+          <ul class="nav">
+            {nav.map((n) => (
+              <li><a href={url(n.href)} aria-current={isCurrent(n.href) ? 'page' : undefined}>{n.label}</a></li>
+            ))}
+            <li><a href={site.albumUrl} target="_blank" rel="noopener">Photo Album &#x2197;</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          This is a personal outreach journal by {site.author}, written for students and families.
+          Opinions are my own. This site does not speak for my employer, the National Science Foundation,
+          the U.S. Antarctic Program, or Antarctica New Zealand.
+        </p>
+        <p>
+          <strong>Privacy:</strong> This site has no comments, no ads, and no tracking. Student names and photos are
+          never posted. Questions come in through teachers. <a href={url('/teachers/#privacy')}>Read more</a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

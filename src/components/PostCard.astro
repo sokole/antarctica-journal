@@ -1,0 +1,22 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { formatDate, postUrl } from '../lib/util';
+interface Props { post: CollectionEntry<'posts'> }
+const { post } = Astro.props;
+const { title, date, summary, location, draft } = post.data;
+const cover = post.data.cover ?? post.data.gallery[0]?.image;
+const coverAlt = post.data.cover_alt ?? post.data.gallery[0]?.alt ?? '';
+---
+<a class="card post-card" href={postUrl(post)}>
+  {cover ? (
+    <Image class="thumb" src={cover} alt={coverAlt} widths={[400, 800]} sizes="(max-width: 40rem) 100vw, 20rem" loading="lazy" />
+  ) : (
+    <div class="thumb noimg" aria-hidden="true">&#x2744;&#xFE0F;</div>
+  )}
+  <div class="body">
+    <div class="meta">{formatDate(date)}{location && <> &middot; {location}</>}</div>
+    <h3>{draft && <span class="draft-flag">DRAFT</span>} {title}</h3>
+    {summary && <p>{summary}</p>}
+  </div>
+</a>

@@ -1,0 +1,19 @@
+---
+import { existsSync } from 'node:fs';
+import { url } from '../lib/util';
+interface Props { file: string; poster?: string; caption?: string }
+const { file, poster, caption } = Astro.props;
+// Videos are stored in public/media/video/ and referenced as /media/video/name.mp4
+const src = url(file);
+// prep_media.py writes a poster image next to each clip with the same name + .jpg
+// (clips uploaded through the web editor may not have one, so only use it if it exists).
+const autoPoster = file.replace(/\.mp4$/i, '.jpg');
+const posterSrc = poster ? url(poster) : existsSync(`public/${autoPoster.replace(/^\//, '')}`) ? url(autoPoster) : undefined;
+---
+<figure class="video">
+  <video controls preload="none" playsinline poster={posterSrc}>
+    <source src={src} type="video/mp4" />
+    Your browser can't play this video. <a href={src}>Download it here</a>.
+  </video>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

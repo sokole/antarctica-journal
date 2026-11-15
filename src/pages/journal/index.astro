@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPosts, slugifyTag, url } from '../../lib/util';
+const posts = await getPosts();
+const tags = [...new Set(posts.flatMap((p) => p.data.tags))].sort();
+---
+<Base title="Journal" description="All field journal posts from Antarctica.">
+  <h1>Field Journal</h1>
+  <p>Every post from my trip, newest first. When I'm at a tent camp with no internet, posts will pause for a few days.</p>
+  {tags.length > 0 && (
+    <p><strong>Topics:</strong></p>
+    <ul class="tags">{tags.map((t) => <li><a href={url(`/tags/${slugifyTag(t)}/`)}>{t}</a></li>)}</ul>
+  )}
+  {posts.length === 0 ? (
+    <p class="callout">No posts yet. Check back soon!</p>
+  ) : (
+    <div class="grid" style="margin-top:1rem">{posts.map((p) => <PostCard post={p} />)}</div>
+  )}
+</Base>

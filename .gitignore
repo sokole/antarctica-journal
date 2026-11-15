@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+# Family page source stays local - only the encrypted output in public/family/ is committed
+family-src/
+family-build/
+# raw media dumps
+raw/
+*.MOV
+*.HEIC

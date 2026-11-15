@@ -1,0 +1,13 @@
+---
+import site from '../data/site.json';
+// The first fact is shown without JavaScript; a small script swaps in "today's" fact.
+---
+<section class="card fact" aria-label="Antarctic fact of the day">
+  <strong>&#x1F9CA; Antarctic fact of the day:</strong>
+  <p id="fact" style="margin:.3rem 0 0">{site.facts[0]}</p>
+</section>
+<script is:inline define:vars={{ facts: site.facts }}>
+  const start = new Date(new Date().getFullYear(), 0, 0);
+  const day = Math.floor((Date.now() - start.getTime()) / 86400000);
+  document.getElementById('fact').textContent = facts[day % facts.length];
+</script>

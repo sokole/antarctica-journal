@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import StatusCard from '../components/StatusCard.astro';
+import FactBox from '../components/FactBox.astro';
+import PostCard from '../components/PostCard.astro';
+import site from '../data/site.json';
+import { getPosts, url } from '../lib/util';
+const posts = (await getPosts()).slice(0, 6);
+---
+<Base>
+  <Hero />
+  <h1>Hello from the bottom of the world!</h1>
+  <p style="font-size:1.12rem;max-width:44rem">
+    I'm a scientist traveling to the <strong>McMurdo Dry Valleys of Antarctica</strong>, one of the coldest and driest
+    places on Earth. My team is studying the tiny mosses, lichens, and other living things that survive there,
+    using special tools that measure colors of light. Follow along here, and send me your questions!
+  </p>
+  <div class="grid" style="margin:1.2rem 0">
+    <StatusCard />
+    <FactBox />
+  </div>
+  <p style="display:flex;gap:.6rem;flex-wrap:wrap">
+    <a class="btn" href={url('/ask/')}>Ask me a question</a>
+    <a class="btn secondary" href={site.albumUrl} target="_blank" rel="noopener">See all my photos &#x2197;</a>
+  </p>
+
+  <h2>Latest journal posts</h2>
+  {posts.length === 0 ? (
+    <p class="callout">My first posts are coming soon. Check back after December 5!</p>
+  ) : (
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+  )}
+  {posts.length > 0 && <p><a href={url('/journal/')}>See all journal posts &rarr;</a></p>}
+</Base>

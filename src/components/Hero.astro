@@ -1,0 +1,31 @@
+---
+// Simple illustration of a Dry Valley: brown valley floor, glacier tongue, frozen lake, midnight sun.
+---
+<div class="hero">
+  <svg viewBox="0 0 1200 300" role="img" aria-labelledby="hero-title">
+    <title id="hero-title">Drawing of a dry Antarctic valley with mountains, a glacier, a frozen lake, and the sun in the sky</title>
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#8ec5e8" /><stop offset="1" stop-color="#e3f2fb" />
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="300" fill="url(#sky)" />
+    <circle cx="980" cy="70" r="34" fill="#ffd166" />
+    <circle cx="980" cy="70" r="52" fill="#ffd166" opacity=".25" />
+    <!-- far mountains with snow caps -->
+    <path d="M0 190 L120 110 L210 160 L330 70 L450 150 L560 95 L700 165 L820 85 L930 150 L1050 100 L1200 170 L1200 300 L0 300Z" fill="#7d8ea0" />
+    <path d="M300 92 L330 70 L362 95 L345 90 L330 100 L315 90Z M535 112 L560 95 L585 115 L560 108Z M795 103 L820 85 L848 106 L822 100Z M1025 117 L1050 100 L1078 120 L1050 112Z" fill="#fff" />
+    <!-- glacier tongue -->
+    <path d="M760 160 C820 150 900 160 960 200 L960 235 C900 225 840 215 770 215Z" fill="#f4fbff" stroke="#bcdcef" stroke-width="3" />
+    <!-- valley floor -->
+    <path d="M0 215 C200 195 400 230 600 212 C800 195 1000 232 1200 210 L1200 300 L0 300Z" fill="#b08968" />
+    <path d="M0 250 C250 238 450 262 700 248 C900 238 1050 262 1200 250 L1200 300 L0 300Z" fill="#9c7653" />
+    <!-- frozen lake -->
+    <ellipse cx="420" cy="245" rx="170" ry="18" fill="#d7eef9" stroke="#a9d3ea" stroke-width="3" />
+    <!-- tiny moss patches -->
+    <circle cx="640" cy="262" r="6" fill="#4f772d" /><circle cx="652" cy="266" r="4" fill="#6a994e" />
+    <circle cx="180" cy="272" r="5" fill="#4f772d" /><circle cx="925" cy="268" r="5" fill="#6a994e" />
+    <!-- tents -->
+    <path d="M1040 262 L1065 232 L1090 262Z" fill="#d1495b" /><path d="M1095 264 L1115 240 L1135 264Z" fill="#f2a541" />
+  </svg>
+</div>

@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPosts, slugifyTag, url } from '../../lib/util';
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  const tags = [...new Set(posts.flatMap((p) => p.data.tags))];
+  return tags.map((tag) => ({
+    params: { tag: slugifyTag(tag) },
+    props: { tag, posts: posts.filter((p) => p.data.tags.includes(tag)) },
+  }));
+}
+const { tag, posts } = Astro.props;
+---
+<Base title={`Posts about ${tag}`}>
+  <p><a href={url('/journal/')}>&larr; All posts</a></p>
+  <h1>Posts about &ldquo;{tag}&rdquo;</h1>
+  <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+</Base>

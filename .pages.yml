@@ -1,0 +1,161 @@
+# Pages CMS (https://app.pagescms.org) - browser/phone editor for this repo.
+# Sign in with GitHub, open sokole/antarctica-journal, and edit posts without touching git.
+# Every save is a commit to main, which triggers the GitHub Pages deploy (~2 minutes).
+
+media:
+  - name: photos
+    label: Photos
+    input: src/assets/media
+    # Posts live in src/content/posts/, so this relative path lets Astro find and resize photos.
+    output: ../../assets/media
+    categories: [image]
+    rename: safe
+  - name: videos
+    label: Videos (short clips only!)
+    input: public/media/video
+    output: /media/video
+    categories: [video, image]
+    rename: safe
+
+content:
+  - name: posts
+    label: Journal posts
+    type: collection
+    path: src/content/posts
+    format: yaml-frontmatter
+    filename: "{fields.date}-{primary}.md"
+    view:
+      primary: title
+      fields: [title, date, draft]
+      sort: date
+      order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: summary
+        label: One-sentence summary (shown on the post card)
+        type: string
+      - name: location
+        label: Location (general only, e.g. "Scott Base" or "Dry Valleys")
+        type: string
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+        description: "e.g. science, camp-life, animals, mailbag, getting-ready"
+      - name: draft
+        label: Draft (hidden from the site while checked)
+        type: boolean
+        default: true
+      - name: body
+        label: Post text
+        type: rich-text
+        description: "Write here. Add photos in the Photos section below, not in the text."
+        options:
+          format: markdown
+          media: false
+      - name: gallery
+        label: Photos
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{caption}"
+        fields:
+          - name: image
+            label: Photo
+            type: image
+            required: true
+            options:
+              media: photos
+          - name: alt
+            label: Describe the photo (for screen readers)
+            type: string
+          - name: caption
+            label: Caption
+            type: string
+      - name: cover
+        label: Cover photo (optional - otherwise the first gallery photo is used)
+        type: image
+        options:
+          media: photos
+      - name: cover_alt
+        label: Cover photo description
+        type: string
+      - name: videos
+        label: Video clips (compress first! keep under ~10 MB)
+        type: object
+        list: true
+        fields:
+          - name: file
+            label: Video file (.mp4)
+            type: file
+            required: true
+            options:
+              media: videos
+          - name: caption
+            label: Caption
+            type: string
+      - name: album_link
+        label: Show "more photos in my album" button
+        type: boolean
+        default: true
+
+  - name: site
+    label: Where am I now? / Site settings
+    type: file
+    path: src/data/site.json
+    format: json
+    fields:
+      - name: currentStop
+        label: Current stop
+        type: select
+        options:
+          values: [home, christchurch, scott-base, pyramid-trough, fryxell, scott-base-return, home-return]
+      - name: statusNote
+        label: Status message (shown on the home page)
+        type: text
+      - name: statusUpdated
+        label: Status updated on
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: formUrl
+        label: Google Form link (Ask a Scientist)
+        type: string
+      - name: albumUrl
+        label: Google Photos shared album link
+        type: string
+      - name: title
+        type: string
+      - name: subtitle
+        type: string
+      - name: author
+        type: string
+      - name: description
+        type: text
+      - name: stops
+        label: Trip stops
+        type: object
+        list: true
+        fields:
+          - name: id
+            type: string
+          - name: name
+            type: string
+          - name: dates
+            type: string
+          - name: blurb
+            type: text
+      - name: facts
+        label: Antarctic facts of the day
+        type: text
+        list: true
