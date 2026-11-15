@@ -18,7 +18,7 @@ in all, including **infrared** light that our eyes can't see. Healthy plants bou
 If we had infrared eyes, plants would glow!
 
 Each material has its own pattern of colors, like a **color fingerprint**. In Antarctica, my team will measure the
-fingerprints of mosses, lichens, and the rocks and soils around them. Then we'll fly drones with special cameras
+fingerprints of microbial mats, mosses, and the rocks and soils around them. Then we'll fly drones with special cameras
 to make maps of where life is hiding in the Dry Valleys.
 
 **Try this at home or school:** Hold an old CD or DVD under a lamp and tilt it. See the rainbow? The CD splits light

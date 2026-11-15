@@ -1,6 +1,6 @@
 # Follow a Scientist to Antarctica!
 
-**Dr. Eric Sokol**, an ecologist, is traveling to the **McMurdo Dry Valleys of Antarctica** from **December 2026 to January 2027**. He's part of a U.S.–New Zealand team studying the mosses, lichens, and microbes that survive in the coldest desert on Earth.
+**Dr. Eric Sokol**, an ecologist, is traveling to the **McMurdo Dry Valleys of Antarctica** from **December 2026 to January 2027**. He's part of a U.S.–New Zealand team studying the microbial mats and mosses, the main food makers (primary producers), that survive in the coldest desert on Earth.
 
 ## 🌐 The website
 **https://sokole.github.io/antarctica-journal/**
