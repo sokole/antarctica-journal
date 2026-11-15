@@ -1,6 +1,6 @@
 # Notes from the Coldest Desert
 
-Eric Sokol's Antarctic field journal: an outreach site for elementary school classes and family during the 2026–27 McMurdo Dry Valleys deployment.
+Eric Sokol's Antarctic field journal: an outreach site for 3rd and 4th grade classes and family during the 2026–27 McMurdo Dry Valleys deployment.
 
 **Live:** https://sokole.github.io/antarctica-journal/
 
@@ -48,5 +48,6 @@ Requires Node 22+ and Python 3.10+.
 - `src/assets/media/`: photos
 - `public/media/video/`: video clips
 - `src/data/site.json`: current location, form and album links, trip stops, daily facts
+- `src/assets/maps/`: map images (regenerate with `python scripts/make_maps.py`, needs `pip install cartopy pykdtree`)
 - `docs/`: Google Form setup, teacher handout, field posting checklist
 - `CLAUDE.md`: conventions and content rules

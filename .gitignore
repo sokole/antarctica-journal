@@ -10,3 +10,4 @@ family-build/
 raw/
 *.MOV
 *.HEIC
+scripts/.map-cache/

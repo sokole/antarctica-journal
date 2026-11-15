@@ -1,0 +1,56 @@
+{
+  "journey-globe": {
+    "denver": [
+      0.7566,
+      0.1257
+    ],
+    "christchurch": [
+      0.2926,
+      0.6985
+    ],
+    "scott-base": [
+      0.4322,
+      0.899
+    ],
+    "fryxell": [
+      0.4265,
+      0.8998
+    ],
+    "pyramid-trough": [
+      0.4308,
+      0.9022
+    ]
+  },
+  "antarctica": {
+    "scott-base": [
+      0.4679,
+      0.2778
+    ],
+    "fryxell": [
+      0.4531,
+      0.276
+    ],
+    "pyramid-trough": [
+      0.4567,
+      0.2882
+    ],
+    "south-pole": [
+      0.5,
+      0.5
+    ]
+  },
+  "dry-valleys": {
+    "scott-base": [
+      0.7495,
+      0.4216
+    ],
+    "fryxell": [
+      0.2385,
+      0.2305
+    ],
+    "pyramid-trough": [
+      0.2896,
+      0.7946
+    ]
+  }
+}

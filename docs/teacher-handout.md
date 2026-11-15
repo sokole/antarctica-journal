@@ -5,7 +5,7 @@
 ## 🌐 The website
 **https://sokole.github.io/antarctica-journal/**
 
-- **Journal:** posts with photos and short videos, written for grades K–5.
+- **Journal:** posts with photos and short videos, written for 3rd and 4th graders.
 - **Map:** where Eric is on the trip.
 - **The Science:** kid-friendly explanations and a word list.
 - **For Teachers:** classroom activity ideas.

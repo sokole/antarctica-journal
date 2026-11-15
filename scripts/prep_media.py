@@ -172,7 +172,7 @@ def main() -> int:
             "draft: true",
             "---",
             "",
-            "Write your post here. Short paragraphs work best for young readers.",
+            "Write your post here. Short paragraphs and bold key words work best for 3rd and 4th graders.",
             "",
         ]
         post.write_text("\n".join(lines), encoding="utf-8")

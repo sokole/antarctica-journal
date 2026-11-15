@@ -18,7 +18,7 @@ Use this when Eric says something like "make a post from these photos" or "/new-
 3. **Look at each photo** in `src/assets/media/<date>-<slug>-NN.jpg`, then write real `alt` text and short captions.
    - Flag any photo that shows a person's face or a recognizable person, so Eric can confirm consent.
    - Flag any photo that shows a screen, a document, or a GPS display, which could leak location or schedule details.
-4. **Write the body** from Eric's notes in his voice. The audience is 6 to 10 years old:
+4. **Write the body** from Eric's notes in his voice. The audience is 3rd and 4th graders (ages 8-10). Grade-level vocabulary is fine; define science words the first time they appear:
    - Short paragraphs, **bold** key words.
    - One "Try this" or "Question to think about" at the end.
    - Follow every rule in `CLAUDE.md` under "Content rules".
