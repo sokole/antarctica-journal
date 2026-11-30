@@ -11,3 +11,5 @@ raw/
 *.MOV
 *.HEIC
 scripts/.map-cache/
+# editor
+*.code-workspace
