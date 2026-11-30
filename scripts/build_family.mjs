@@ -18,7 +18,7 @@
  *
  * IMPORTANT: always use the same password, or the boys' saved "remember me" stops working.
  */
-import { readdir, readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+import { readdir, readFile, writeFile, mkdir, rm, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -107,8 +107,17 @@ const args = [
 ];
 if (process.env.FAMILY_PASSWORD) args.push('-p', process.env.FAMILY_PASSWORD);
 // cwd = repo so StatiCrypt keeps its salt in .staticrypt.json (committed; it is not secret).
+const outFile = path.join(outDir, 'index.html');
+const before = existsSync(outFile) ? (await stat(outFile)).mtimeMs : 0;
 const r = spawnSync(process.execPath, args, { cwd: repo, stdio: 'inherit' });
 await rm(tmpDir, { recursive: true, force: true });
 if (r.status !== 0) process.exit(r.status ?? 1);
+// StatiCrypt exits 0 without writing anything if its password prompt gets no input
+// (e.g. run from a non-interactive shell). Catch that instead of reporting success.
+if (!existsSync(outFile) || (await stat(outFile)).mtimeMs <= before) {
+  console.error('\nNo encrypted page was written. Run this in a regular terminal so you can type the password,');
+  console.error('or set FAMILY_PASSWORD for a non-interactive run.');
+  process.exit(1);
+}
 console.log(`\nEncrypted family page written to ${path.relative(repo, path.join(outDir, 'index.html'))}`);
 console.log('Commit and push public/family/index.html to publish. Your notes in family-src/ stay private.');
