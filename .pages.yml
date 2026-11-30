@@ -27,8 +27,10 @@ content:
     view:
       primary: title
       fields: [title, date, draft]
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Title
