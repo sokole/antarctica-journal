@@ -1,6 +1,6 @@
 ---
 title: "Packing for the coldest place on Earth"
-date: 2026-11-27
+date: 2026-12-01
 summary: "What does a scientist pack for Antarctica? (Hint: lots of layers!)"
 location: "Colorado"
 tags: [getting-ready, camp-life]

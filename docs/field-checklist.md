@@ -2,7 +2,8 @@
 
 ## Before Dec 5
 - [ ] Review the 4 draft posts in `src/content/posts/`, edit them, and set `draft: false`.
-- [ ] Create the Google Form (`docs/google-form-setup.md`) and paste its link into `site.json` as `formUrl`.
+- [x] Create the Google Form (`docs/google-form-setup.md`) and paste its link into `site.json` as `formUrl`.
+- [x] Turn on email notifications for new form responses (Form → Responses → ⋮ → Get email notifications), and send yourself a test question.
 - [ ] Choose the family password, run `npm run family`, then commit and push. Write the password down for the boys.
 - [ ] Do a test post from your phone through Pages CMS, then delete it.
 - [ ] Do a test post from the laptop with `prep_media.py`, then push it.
@@ -20,6 +21,6 @@
 - [ ] Add your best originals to the Google Photos album when bandwidth allows.
 
 ## Mailbag routine (at Scott Base)
-1. Open the responses Sheet.
+1. Open the responses Sheet (it's linked to the form).
 2. Pick 3–6 questions marked "OK to quote".
 3. Write a `mailbag`-tagged post: "A 3rd grader asked: ..."
