@@ -31,12 +31,28 @@ const large = await Promise.all(items.map((it) => getImage({ src: it.image, widt
   if (dlg) {
     const img = dlg.querySelector('img')!;
     const cap = dlg.querySelector('p')!;
+    const open = (src: string, caption: string) => {
+      img.src = src;
+      img.alt = caption;
+      cap.textContent = caption;
+      dlg.showModal();
+    };
     document.querySelectorAll<HTMLButtonElement>('.gallery button[data-full]').forEach((b) => {
-      b.addEventListener('click', () => {
-        img.src = b.dataset.full!;
-        img.alt = b.dataset.caption ?? '';
-        cap.textContent = b.dataset.caption ?? '';
-        dlg.showModal();
+      b.addEventListener('click', () => open(b.dataset.full!, b.dataset.caption ?? ''));
+    });
+    // Photos placed in the post text: click (or Enter) to see full size.
+    // Caption = the italic line right after the photo, if there is one, else the alt text.
+    document.querySelectorAll<HTMLImageElement>('.post .prose img').forEach((pic) => {
+      const next = pic.closest('p')?.nextElementSibling;
+      const em = next?.tagName === 'P' && next.children.length === 1 ? next.querySelector(':scope > em') : null;
+      const caption = em?.textContent?.trim() || pic.alt;
+      pic.tabIndex = 0;
+      pic.setAttribute('role', 'button');
+      pic.setAttribute('aria-label', `Enlarge photo: ${pic.alt || caption}`);
+      const go = () => open(pic.currentSrc || pic.src, caption);
+      pic.addEventListener('click', go);
+      pic.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }
       });
     });
     dlg.addEventListener('click', () => dlg.close());
