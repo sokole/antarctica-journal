@@ -1,0 +1,23 @@
+{
+  // Terminal > Run Task > "Preview site" starts the Astro dev server in a terminal tab.
+  // Preview: http://localhost:4321/antarctica-journal/   Stop: click the trash icon on its terminal tab.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Preview site",
+      "type": "npm",
+      "script": "dev",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "astro",
+        "pattern": { "regexp": "^__never_matches__$" },
+        "background": {
+          "activeBegins": true,
+          "beginsPattern": "astro dev",
+          "endsPattern": "ready in|watching for file changes"
+        }
+      },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    }
+  ]
+}

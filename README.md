@@ -28,12 +28,33 @@ You can prepare posts offline at camp and push them later, whenever you're onlin
 ### 3. With Claude Code
 Open this folder in Claude Code and type `/new-post`, or say "make a post from the photos in X".
 
+## Preview before you push
+Every push to `main` goes live in about a minute, so check changes locally first.
+
+**In VS Code (easiest):**
+1. **Terminal → Run Task… → Preview site.** It opens a "Preview site" terminal tab with the server logs. The status-bar spinner stops when it's ready.
+2. Open http://localhost:4321/antarctica-journal/ in a browser. Or press Ctrl+Shift+P → **Simple Browser: Show** and paste that address to view it next to your editor.
+3. Edit and save. The page reloads on its own. Build errors show up in the "Preview site" tab.
+4. To stop it, click the trash-can icon on the "Preview site" tab, or use **Terminal → Terminate Task**.
+
+**From any terminal (PowerShell or Git Bash):** `cd` into this repo folder first, then run `npm run dev`. Press Ctrl+C to stop.
+
+Notes:
+- Drafts (`draft: true`) show in the preview but not on the live site.
+- Only one preview can use port 4321. If it's taken, Astro picks another port and prints it.
+- "npm is not recognized" means the terminal started before Node was on PATH. Restart VS Code.
+- To check the production build exactly, run `npm run build`. Errors there will also fail the GitHub deploy.
+
 ## Family page (for the boys)
+Run these in a regular terminal, like PowerShell or VS Code's terminal, from this repo folder. Claude Code's `!` prompt can't take the password.
 ```bash
-npm run family          # reads family-src/*.md and asks for the password
+npm run family          # reads family-src/*.md and asks for the password (shown as you type)
 git add public/family/index.html && git commit -m "Family page" && git push
 ```
 `family-src/` is git-ignored. Only the encrypted page is published, at `/antarctica-journal/family/`. Use the **same password** every time.
+- Re-run `npm run family` after **every** note edit. The push only carries the encrypted page, so edits made after the last build won't show.
+- To preview it, start the preview (above) and open http://localhost:4321/antarctica-journal/family/.
+- `family-src/` exists only on this laptop. Back it up somewhere private.
 
 ## Setup on a new machine
 ```bash
