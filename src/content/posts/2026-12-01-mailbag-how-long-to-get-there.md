@@ -12,7 +12,7 @@ draft: false
 
 Great question! The answer is: **about two weeks**. But I'm not traveling the entire time. The trip has **four legs**. Each **leg** is a part of a long journey.
 
-**Leg 1: Colorado to New Zealand.** I fly on a comercial airplane, like you would fly on, from Denver International Airport to **Christchurch, New Zealand**. That's about **7,700 miles**, with stops to change planes in California and Auckland, NZ along the way. I will be traveling about 24 hours during this leg.
+**Leg 1: Colorado to New Zealand.** I fly on a commercial airplane, like you would fly on, from Denver International Airport to **Christchurch, New Zealand**. That's about **7,700 miles**, with stops to change planes in California and Auckland, NZ along the way. I will be traveling about 24 hours during this leg.
 
 During this leg, I will cross the **International Date Line**. That's an imaginary line in the Pacific Ocean where the calendar jumps ahead one day. 
 
