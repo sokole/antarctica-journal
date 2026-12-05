@@ -49,7 +49,11 @@ const large = await Promise.all(items.map((it) => getImage({ src: it.image, widt
       pic.tabIndex = 0;
       pic.setAttribute('role', 'button');
       pic.setAttribute('aria-label', `Enlarge photo: ${pic.alt || caption}`);
-      const go = () => open(pic.currentSrc || pic.src, caption);
+      // Google Photos links (lh3.googleusercontent.com/...=w1200) show a post-sized copy;
+      // ask Google for a bigger one for the enlarged view.
+      const src = pic.currentSrc || pic.src;
+      const full = /^https:\/\/lh3\.googleusercontent\.com\//.test(src) ? src.replace(/=[^=/]*$/, '=w2400') : src;
+      const go = () => open(full, caption);
       pic.addEventListener('click', go);
       pic.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); }

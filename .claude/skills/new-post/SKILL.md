@@ -7,6 +7,8 @@ description: Turn a folder of field photos/videos plus rough notes into a kid-fr
 
 Use this when Eric says something like "make a post from these photos" or "/new-post <folder> <notes>".
 
+If the photos come as Google Photos share links (`photos.app.goo.gl/...`) instead of a folder, don't download them or run `prep_media.py` on them. Hotlink them in the post body as described in CLAUDE.md, under "Photos from Google Photos links".
+
 1. **Gather:** ask for or confirm these if they weren't given:
    - the media folder
    - the date (YYYY-MM-DD; the default is today)

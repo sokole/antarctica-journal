@@ -15,7 +15,7 @@
 ## Each post
 - [ ] No student info. People appear only with their OK. Credit teammates' photos.
 - [ ] No real-time or upcoming flight or camp-move details. Locations stay general.
-- [ ] No drone footage taken for scenery. No logos or product shots.
+- [ ] No drone footage taken for scenery. No product promotion (everyday brand logos in the background are fine).
 - [ ] 3–8 photos with alt text, and clips of 30 seconds or less. Keep the post under about 25 MB.
 - [ ] Update "Where is Eric now?" (`currentStop`, `statusNote`, `statusUpdated`).
 - [ ] Add your best originals to the Google Photos album when bandwidth allows.
