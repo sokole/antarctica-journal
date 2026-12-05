@@ -14,6 +14,7 @@ Outreach site for 3rd and 4th grade classes and Eric's two sons during the K026 
 - **Photos:** `src/assets/media/`. Front matter references them as `../../assets/media/<file>.jpg`, and Astro resizes them at build.
 - **Videos:** `public/media/video/<file>.mp4`, with an optional same-name `.jpg` poster. Front matter references them as `/media/video/<file>.mp4`.
 - **Site status and settings:** `src/data/site.json`. This holds `currentStop`, `statusNote`, `statusUpdated`, `formUrl`, `albumUrl`, the trip `stops`, and the daily `facts`.
+- **Scheduled status:** `src/data/schedule.json`. The daily Action `.github/workflows/status-schedule.yml` runs `scripts/apply_schedule.mjs`. It copies the latest due switch into `site.json` (unless `statusUpdated` is already on or after the switch date), commits, and starts `deploy.yml`. To change Eric's status for him, edit `site.json` and set `statusUpdated` to today, so the schedule won't overwrite it. Because the Action commits to `main`, run `git pull --rebase` before pushing. README has the user-facing directions.
 - **Family page:** built locally by `npm run family` from the git-ignored `family-src/` and encrypted with StatiCrypt to `public/family/index.html`.
   - **Never** commit `family-src/` or any unencrypted family content. The repo is public.
 

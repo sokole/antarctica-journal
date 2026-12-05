@@ -1,0 +1,42 @@
+name: Scheduled status update
+
+# Moves the "Where is Eric now?" status along the schedule in src/data/schedule.json.
+# See "Scheduled status updates" in README.md.
+on:
+  schedule:
+    # 11:30 UTC is about 12:30 am New Zealand time; 18:30 UTC is a backup run (about 7:30 am NZ).
+    # Running twice is safe: a switch is only applied once.
+    - cron: '30 11 * * *'
+    - cron: '30 18 * * *'
+  workflow_dispatch: # "Run workflow" button on the Actions tab, to apply a due switch right away
+
+permissions:
+  contents: write # commit site.json
+  actions: write  # start the deploy workflow
+
+concurrency:
+  group: status-schedule
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - id: apply
+        run: node scripts/apply_schedule.mjs
+      - if: steps.apply.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/site.json
+          git commit -m "Status: scheduled update to $(node -p "require('./src/data/site.json').currentStop")"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Pushes made by this workflow don't trigger other workflows, so start the deploy directly.
+          gh workflow run deploy.yml --ref main

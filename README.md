@@ -28,6 +28,36 @@ You can prepare posts offline at camp and push them later, whenever you're onlin
 ### 3. With Claude Code
 Open this folder in Claude Code and type `/new-post`, or say "make a post from the photos in X".
 
+## Scheduled status updates
+The "Where is Eric now?" box, the trip timeline, and the "I'm here!" map marker all follow `currentStop` in `src/data/site.json`. A GitHub Action (`.github/workflows/status-schedule.yml`) moves it for you, following your schedule in **`src/data/schedule.json`**:
+
+```json
+{ "date": "2026-12-11", "stop": "scott-base", "note": "I'm in Antarctica! We're getting our gear ready at Scott Base." }
+```
+
+**How it works**
+- The Action runs every day, around 12:30 am and 7:30 am New Zealand time (McMurdo and Scott Base use NZ time).
+- It finds the latest switch whose date has arrived and copies it into `site.json`: `stop` becomes `currentStop`, `note` becomes the status message, and today becomes the "Updated" date. Then it redeploys the site, which takes about 2 minutes.
+- Each switch is applied once. **Manual updates win:** if you update your status by hand (Pages CMS, Claude, or editing `site.json`), the Action leaves it alone until the next switch date comes.
+
+**Change the schedule** (plans move, flights get delayed):
+- **Phone or browser:** in Pages CMS, open **Scheduled status updates**. Edit a date, stop, or message, or add or remove a switch, then save.
+- **Laptop:** edit `src/data/schedule.json`, then commit and push.
+- `stop` must be one of the stop `id`s in `site.json`: `home`, `christchurch`, `scott-base`, `pyramid-trough`, `fryxell`, `scott-base-return`, `home-return`. If there's a typo, the Action fails and GitHub emails you. Nothing on the site changes until it's fixed.
+- **Pause it:** set `"enabled": false` (or uncheck **Turn on scheduled updates** in Pages CMS). Turn it back on the same way.
+- **Apply a switch right now** (for example, after moving a date earlier): on GitHub, go to **Actions → Scheduled status update → Run workflow**.
+
+**Check it before it happens:**
+```bash
+node scripts/apply_schedule.mjs --dry-run                     # what would happen today
+node scripts/apply_schedule.mjs --dry-run --today 2026-12-19  # what would happen on Dec 19
+```
+
+**Keep in mind**
+- **Run `git pull` before you work on the laptop.** The Action commits to `main`, so your copy falls behind after each switch. If a push is rejected, run `git pull --rebase` and push again.
+- **Timing rule:** no real-time or advance travel details. Each switch date is set **one day after** the planned arrival, so the site never shows a move before it happens. If a move is delayed, push that switch's date later. Turning the schedule off is fine too.
+- The switches only move the status. To change the stop names, dates, or descriptions shown on the timeline, edit `stops` in `site.json` (Pages CMS: **Where am I now? / Site settings → Trip stops**).
+
 ## Preview before you push
 Every push to `main` goes live in about a minute, so check changes locally first.
 

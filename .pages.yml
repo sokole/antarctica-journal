@@ -161,3 +161,36 @@ content:
         label: Antarctic facts of the day
         type: text
         list: true
+
+  - name: schedule
+    label: Scheduled status updates
+    type: file
+    path: src/data/schedule.json
+    format: json
+    fields:
+      - name: enabled
+        label: Turn on scheduled updates
+        type: boolean
+        default: true
+      - name: timezone
+        label: Time zone for the switch dates
+        type: string
+        default: Pacific/Auckland
+      - name: switches
+        label: Status switches (applied once each, on or after the date)
+        type: object
+        list: true
+        fields:
+          - name: date
+            label: Switch on (date)
+            type: date
+            options:
+              format: yyyy-MM-dd
+          - name: stop
+            label: Stop
+            type: select
+            options:
+              values: [home, christchurch, scott-base, pyramid-trough, fryxell, scott-base-return, home-return]
+          - name: note
+            label: Status message
+            type: text
