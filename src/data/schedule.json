@@ -2,7 +2,7 @@
   "enabled": true,
   "timezone": "Pacific/Auckland",
   "switches": [
-    { "date": "2026-12-08", "stop": "christchurch", "note": "I made it to New Zealand! Next: trying on my cold-weather gear and safety training." },
+    { "date": "2026-12-07", "stop": "christchurch", "note": "I made it to New Zealand! Next: trying on my cold-weather gear and safety training." },
     { "date": "2026-12-11", "stop": "scott-base", "note": "I'm in Antarctica! We're getting our gear and science instruments ready at Scott Base." },
     { "date": "2026-12-19", "stop": "pyramid-trough", "note": "I'm at a tent camp in the Dry Valleys. There's no internet here, so new posts will pause for a while!" },
     { "date": "2026-12-29", "stop": "fryxell", "note": "I'm camping next to a frozen lake in Taylor Valley, studying microbial mats and mosses." },

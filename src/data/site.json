@@ -5,9 +5,9 @@
   "description": "A field journal for 3rd and 4th grade classes following a science expedition to the McMurdo Dry Valleys of Antarctica, December 2026 - January 2027.",
   "albumUrl": "https://photos.app.goo.gl/VvyrayTRQPKAxoJr5",
   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdIGyQt9XFsqmCJs17mJzr20x8mg6IyTCs3m_ksmFpsrA39gA/viewform",
-  "currentStop": "home",
-  "statusNote": "Getting ready! Packing gear and testing science instruments before I leave on December 5.",
-  "statusUpdated": "2026-11-14",
+  "currentStop": "christchurch",
+  "statusNote": "I made it to New Zealand! Next: trying on my cold-weather gear and safety training.",
+  "statusUpdated": "2026-12-07",
   "stops": [
     { "id": "home", "name": "Home (Colorado)", "dates": "Before Dec 5", "blurb": "Packing, testing instruments, and saying goodbye." },
     { "id": "christchurch", "name": "Christchurch, New Zealand", "dates": "about Dec 7-9", "blurb": "Getting special cold-weather clothing and safety training. 7,700 miles from Denver!" },
