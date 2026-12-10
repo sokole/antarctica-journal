@@ -16,9 +16,20 @@ draft: true
 
 **Protecting my body:** ✏️ TODO: Recap **ECW** (Extreme Cold Weather gear): Big Red, bunny boots, gloves and mittens, and layers. Link back to [Packing for the coldest place on Earth](../2026-12-05-packing-for-the-cold/). Mention the dangers it protects against: cold, wind, and the sun bouncing off the ice (sunglasses, sunscreen).
 
-![✏️ TODO alt text](✏️ TODO photo: you in full ECW)
+![A poster titled "The Following Must be Worn or Carried on All Flights" showing a person in cold-weather gear, with arrows pointing to goggles, a balaclava or knit hat, a red parka, mittens or gloves, wind pants or overalls, and big white boots](https://lh3.googleusercontent.com/pw/AP1GczMsvNcFyBys_r7p2mw7xoejCF92wcXEwwxv0jMP9p_NGdNoq-Wr6AHL4_mZycWKoDxSOXp9ZYoL5L-TSt5f7IH8cv1HyoySBrhW6LCfl3_sv7yZtdyn=w1200)
 
-*✏️ TODO caption*
+*The ECW I must wear (or carry) on the flight to Antarctica.*
+
+![Dr. Eric smiling in a big red parka with a fur-lined hood pulled up and a name tag on the chest, standing in a gear room with orange bags on a bench behind him](https://lh3.googleusercontent.com/pw/AP1GczOF0b63VzMYVbxf7VA4rZ0dCc5rjYiF7ERTJkJ1epd-pUanN-E6_3jep5QkaHJfLWA-92sA92c4ynO6wabIujJXI8_0qy0dkqaSgtBfAF8EdtnqfUkc=w1200)
+
+*Trying on my "Big Red."*
+
+![A pair of black insulated wind-pant overalls hanging on a wall next to a pair of puffy white rubber boots on a shelf](https://lh3.googleusercontent.com/pw/AP1GczNaG2I-2Jo8tTUBLr_M5H8JCrJS-LiFLZWz7Q8hy-VUEKLI5iXz6nVrAV4URw5kEQa2jKZ9HqB-YaTtFpvjXi2ZY0cmJDdeCTZQRUKyqrTNW0IJIjuN=w1200)
+
+*Wind pants and bunny boots.*
+
+<!-- ✏️ TODO: International Antarctic Centre photo. The link sent was a duplicate of the wind pants link. Caption: "This is the International Antarctic Centre, the base for Antarctic operations out of Christchurch, NZ. The US Antarctic Program has an office on this campus (not in the picture) where I was issued my ECW." -->
+
 
 **Science instruments:** ✏️ TODO: Two or three instruments, each with one kid-friendly sentence on what it does. The field **spectrometer** measures the colors of light that bounce off things. Once the spectrometer post is published, link to it.
 
