@@ -2,19 +2,19 @@
 title: "Mailbag: What gear keeps you safe (and does the science)?"
 date: 2026-12-11
 summary: "Classes asked about the gear that protects me from the cold, the science instruments I use, and how my team talks to each other."
-location: ""
+location: "Christchurch, New Zealand"
 tags: [mailbag, camp-life]
 album_link: false
-draft: true
+draft: false
 ---
 
-<!-- Answers tracker #5 (Mrs. Wicks), #6 (Riann, Red Hawk), #7 (anonymous 5th grader). Rename the file to the publish date before posting. -->
+**Ms. Sahnow's 3rd Grade Class asked:** *"What kind of gear do you need to pack to protect your body from the environment? What are a few of the instruments you are packing, and what do they do?"*
 
-**Riann's 3rd Grade Class at Red Hawk asked:** *"What kind of gear do you need to pack to protect your body from the environment? What are a few of the instruments you are packing, and what do they do?"*
+![Dr. Eric taking a selfie under a blue and cream sign that reads "United States Antarctic Program, Clothing Distribution Center"](https://lh3.googleusercontent.com/pw/AP1GczOVktqK5TQrWGL6Jg_cdEnunXA8iY5IxrYK8pezuMG1WmJA5vSQAtPSsfHTISG5z81vewjCJJAPyeyGSkHqeeH1bqFPsPcYxbkrcYisPaox7iwLq_EO=w1200)
 
-<!-- ✏️ Check: is "Riann" the teacher's first name? You may want "Mrs./Ms. ___'s 3rd Grade Class" instead. -->
+*I'm visiting the US Antarctic Program's Clothing Distribution Center (CDC) to get my Extreme Cold Weather (ECW) gear. This place is right next to the Christchurch, NZ airport, where we will take off from when we head down to the ice.*
 
-**Protecting my body:** ✏️ TODO: Recap **ECW** (Extreme Cold Weather gear): Big Red, bunny boots, gloves and mittens, and layers. Link back to [Packing for the coldest place on Earth](../2026-12-05-packing-for-the-cold/). Mention the dangers it protects against: cold, wind, and the sun bouncing off the ice (sunglasses, sunscreen).
+**Protecting my body:** To recap, I arrived on Monday (New Zealand time, Sunday back in the US), did training on Tuesday, and then was issued my Extreme Cold Weather (ECW) gear on Wednesday. The ECW includes Big Red (the parka), bunny boots (giant white boots that are super warm and impossible to walk in), gloves and mittens, and layers. See my earlier post with some more information on this [Packing for the coldest place on Earth](../2026-12-05-packing-for-the-cold/). The ECW is important! Everyone who goes to Antarctica needs ECW to protect them from the cold and wind. We are required to wear ECW on all flights (see the picture below), including the flight down to Antarctica and on helicopter flights out to field sites. Another important piece of equipment is sunglasses and sunscreen! The sun will be up the entire time I'm on the ice, and sunlight will be bouncing off the ice and snow and it's easy to get sunburned in weird places.
 
 ![A poster titled "The Following Must be Worn or Carried on All Flights" showing a person in cold-weather gear, with arrows pointing to goggles, a balaclava or knit hat, a red parka, mittens or gloves, wind pants or overalls, and big white boots](https://lh3.googleusercontent.com/pw/AP1GczMsvNcFyBys_r7p2mw7xoejCF92wcXEwwxv0jMP9p_NGdNoq-Wr6AHL4_mZycWKoDxSOXp9ZYoL5L-TSt5f7IH8cv1HyoySBrhW6LCfl3_sv7yZtdyn=w1200)
 
@@ -28,17 +28,14 @@ draft: true
 
 *Wind pants and bunny boots.*
 
-<!-- ✏️ TODO: International Antarctic Centre photo. The link sent was a duplicate of the wind pants link. Caption: "This is the International Antarctic Centre, the base for Antarctic operations out of Christchurch, NZ. The US Antarctic Program has an office on this campus (not in the picture) where I was issued my ECW." -->
-
-
-**Science instruments:** ✏️ TODO: Two or three instruments, each with one kid-friendly sentence on what it does. The field **spectrometer** measures the colors of light that bounce off things. Once the spectrometer post is published, link to it.
+**Science instruments:** Our research will focus on measuring the types of light that reflect off living organisms (like mosses and mats of cyanobacteria and algae) and different types of rocks, gravel, and sand. We want to measure this on the ground with a special instrument called a **spectroradiometer**, which tells us how much of each color you can see, and colors you can't see, are reflecting off of each type of thing. We'll take lots of these readings to build up a library of **spectra**, so we know what kinds of color reflection patterns belong to each type of thing in the landscape. Then we can use this data to better interpret pictures from satellites, and make more accurate maps of where biology is living in Antarctica. Additional important science instruments include field laptops, Global Positioning System (GPS) instruments that tell us where we are, and small drones that also have spectroradiometers mounted on them. All of these are packed away in our science cargo. I will hopefully be able to post more about these, and post some pictures, when I'm in the field.
 
 **A 5th grader asked:** *"What is the most important piece of gear you use?"*
 
-✏️ TODO: Pick one item and say why. Kids love a surprise answer, like sunglasses or a water bottle instead of the parka.
+Big Red, the super warm parka, may be the most important. It can keep you alive in some pretty harsh conditions. However, most of the time in the field, I'm not wearing Big Red because we try to avoid doing field work when conditions are dangerous. In the field, sunglasses and water may be the most important.
 
 **Mrs. Wicks's 4th Grade Class asked:** *"How do you communicate with your team?"*
 
-✏️ TODO: Handheld **radios** for talking around camp, a **satellite phone** for calling the station, and the daily **check-in** so people at the station know everyone is safe. Keep it general, with no schedule details.
+In the Dry Valleys, we use handheld **radios** for talking around camp, communicating with other camps, and talking to the helicopter pilots, and a **satellite phone** for calling the station when the radios are not in range. When we're at the field camp, we must do a daily **check-in** so people at the station know everyone out at the camp is safe.
 
-**Try this:** ✏️ TODO, e.g. "If you could bring only ONE thing to Antarctica (besides clothes), what would it be and why?"
+**Try this:** If you could bring only ONE thing to Antarctica (besides clothes), what would it be and why?
