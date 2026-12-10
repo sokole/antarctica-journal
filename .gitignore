@@ -13,3 +13,6 @@ raw/
 scripts/.map-cache/
 # editor
 *.code-workspace
+
+# Mailbag question tracker (student names + teacher emails) - local only
+mailbag-tracker.md
