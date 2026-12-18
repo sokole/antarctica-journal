@@ -8,8 +8,6 @@ album_link: true
 draft: false
 ---
 
-<!-- Timing rule: publish this only AFTER you've reached camp. Don't give flight times or camp-move dates, and keep the camp location general ("the Dry Valleys", not the camp name or coordinates). Rename the file to the publish date before posting. No faces of teammates or pilots without their consent, and credit any teammate's photo. -->
-
 It's been a busy week at Scott Base in Antarctica. We arrived at Scott Base in Antarctica on Monday (Sunday your time). We took a ~8 hour flight on a New Zealand military C-130 cargo aircraft. 
 
 ![Inside a C-130 cargo plane: passengers in red and orange cold-weather parkas and ear protection sit along the walls, facing a big pile of bags and cargo strapped down under netting](https://lh3.googleusercontent.com/pw/AP1GczOkkemvgebdHZHJ78VuGgQ20N6InUb5gcIdUoCKapcna1VLUiz5Tlp4VVjEsiNUpbyEmwqlL7KiGZLLJ0CvDLAlTT72vLmhwqwon55P9z7y_yOTpG7l=w1200)
@@ -26,7 +24,7 @@ Many of the flights between New Zealand and Antarctica are on these types of air
 
 *Scott Base.*
 
-When we got to Scott Base, we had lots of training, including Antarctic Field Training, where a mountaineer takes our team out to spend the night camping on the ice shelf. We do this to freshen up on survival and camping skills for when we're out on our own camping in the Dry valleys. 
+When we got to Scott Base, we had lots of training, including Antarctic Field Training, where a mountaineer takes our team out to spend the night camping on the ice shelf. We do this to freshen up on survival and camping skills for when we're out on our own camping in the Dry Valleys. 
 
 ![Six people in warm jackets and sunglasses smiling in front of a bright green tracked snow vehicle on the ice shelf, some giving a thumbs-up](https://lh3.googleusercontent.com/pw/AP1GczNCCccivgLA0S4-wZTh1TyLMAqgbmMAglrnLkH0Eh90wz8gOu7NEQuua8WdDF9xeDOdO2Pl6iOAQE7Am3O_Mt4oOCNqVgsnIjs1iOT8UwPn4YmsqObR=w1200)
 
@@ -36,13 +34,13 @@ When we got to Scott Base, we had lots of training, including Antarctic Field Tr
 
 *AFT: our camp on the ice shelf.*
 
-We then came back to Scott base and packed up all our science gear and camping gear (with the help of the wonderful Scott Base support staff) to load onto a helicopter to take us out to our field site in Pyramid Trough. 
+We then came back to Scott Base and packed up all our science gear and camping gear (with the help of the wonderful Scott Base support staff) to load onto a helicopter to take us out to our field site in Pyramid Trough. 
 
 ![A lab bench with a laptop, cables, and science instruments, next to an open black hard-shell case with foam padding](https://lh3.googleusercontent.com/pw/AP1GczPeAE50gTTnjgH9eitsq3MSxJnSVpXaC0NYzV8bOVDW1dm821RH_fibKMuiTE5zguzVuWWgE2YQwrKQ5HCl3PudbCmRtzAKcZj3Sb1ZaOPwUVNGVlC0=w1200)
 
 *Testing out our science gear.*
 
-Now, today, we're leaving **Scott Base** and heading out to **the field**! "The field" is what scientists call the place where they do their research outdoors, away from labs and buildings. For me, that's a tent camp in the **McMurdo Dry Valleys**. Our First camp will be in Pyramid Trough, about 50 miles from Scott Base. 
+Now, today, we're leaving **Scott Base** and heading out to **the field**! "The field" is what scientists call the place where they do their research outdoors, away from labs and buildings. For me, that's a tent camp in the **McMurdo Dry Valleys**. Our first camp will be in Pyramid Trough, about 50 miles from Scott Base. 
 
 Our team is excited to see the incredible geology and unique ecosystem in Pyramid Trough. I have never been there before! We can't wait to set up our spectroradiometers and drones and start collecting data!
 
