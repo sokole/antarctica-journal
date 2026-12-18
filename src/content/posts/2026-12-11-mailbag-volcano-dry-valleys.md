@@ -36,4 +36,6 @@ draft: true
 - **Glaciers** that look like giant white walls
 - Your own surprise favorite
 
+<!-- Snowfall and the biggest glacier get their own post: 2026-12-19-mailbag-snow-seasons-glaciers.md. If you mention Dry Valley glaciers above, you could link to it. If both posts end up with the same snow-comparison "Try this", change one of them. -->
+
 **Try this:** ✏️ TODO, e.g. "Dry Valleys get less snow than most deserts. Look up how much rain or snow your town gets in a year, and compare!"

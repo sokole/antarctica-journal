@@ -12,7 +12,7 @@ draft: true
 
 **Ms. Michele's Buddies Day Program asked:** *"What's the temperature right now?"*
 
-✏️ TODO: A real reading on the day you write this, in °F (and maybe °C). Explain **wind chill** (wind makes it *feel* colder). Point out that December is **summer** in Antarctica!
+✏️ TODO: A real reading on the day you write this, in °F (and maybe °C). Explain **wind chill** (wind makes it *feel* colder). Point out that December is **summer** in Antarctica! Another class asked how warm summer gets and how cold winter gets. If that post is already up, link to it here: [How much snow? How cold? How big is the biggest glacier?](../2026-12-19-mailbag-snow-seasons-glaciers/) (fix the link if that file gets renamed).
 
 **Ms. Michele's Buddies Day Program also asked:** *"Do you have a Christmas tree?"*
 
